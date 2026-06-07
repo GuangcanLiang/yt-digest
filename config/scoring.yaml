@@ -37,7 +37,7 @@ engagement:
 
 # Output settings
 output:
-  top_n: 8
+  top_n: 15
   sections:
     - name: "今日推荐"
       count: 4

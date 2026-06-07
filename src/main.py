@@ -92,9 +92,9 @@ def run_pipeline(verbose: bool = True) -> str:
             print(f"     → {len(scored)} passed minimum score threshold", flush=True)
         
         # Step 5: MMR diversity reranking
-        top_n = 12  # Score extra for diversity filter to pick from
+        top_n = 25  # Score extra for diversity filter to pick from
         top_scored = scored[:top_n]
-        reranked = mmr_rerank(top_scored, top_n=8)
+        reranked = mmr_rerank(top_scored, top_n=15)
         if verbose:
             print(f"\n🎯 MMR reranked: {len(reranked)} final picks", flush=True)
         
