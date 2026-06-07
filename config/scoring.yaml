@@ -1,0 +1,50 @@
+# YouTube CS/Math Video Discovery System — Configuration
+
+# Scoring weights (sum should be ~1.0)
+scoring:
+  content_quality: 0.30      # LLM-based quality assessment
+  channel_authority: 0.20    # Channel tier score
+  engagement_quality: 0.20   # likes/views ratio + velocity
+  freshness: 0.15            # Time decay bonus
+  diversity: 0.10            # MMR diversity bonus
+  relevance: 0.05            # CS/Math keyword match
+
+# Time decay parameters (days)
+freshness:
+  new_threshold: 30          # days: +3 bonus
+  recent_threshold: 180      # days: +2 bonus
+  old_threshold: 730         # days: +1 bonus
+  very_old_threshold: 1825   # days: no bonus (>5yr)
+
+# Video duration filter (seconds)
+duration:
+  min: 480                   # 8 minutes
+  max: 7200                  # 2 hours
+  ideal_min: 900             # 15 minutes
+  ideal_max: 3600            # 60 minutes
+
+# Minimum score threshold
+min_score: 15
+
+# Engagement scoring
+engagement:
+  like_ratio_weight: 0.50
+  comment_ratio_weight: 0.30
+  velocity_weight: 0.20
+  like_ratio_target: 0.05
+  comment_ratio_target: 0.01
+  velocity_target: 5.0
+
+# Output settings
+output:
+  top_n: 8
+  sections:
+    - name: "今日推荐"
+      count: 4
+      max_age_days: 90
+    - name: "经典回看"
+      count: 2
+      min_age_days: 180
+    - name: "课程讲座"
+      count: 2
+      min_duration: 1800

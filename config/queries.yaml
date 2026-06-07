@@ -1,0 +1,57 @@
+# YouTube searches query list (daily keyword recall)
+
+queries:
+  # Computer Science
+  - "computer science lecture 2026"
+  - "algorithms data structures lecture"
+  - "operating systems computer architecture"
+  - "compiler design programming languages"
+  - "distributed systems database"
+  - "computer networks security"
+  - "software engineering best practices"
+  - "programming language theory"
+
+  # Mathematics
+  - "linear algebra lecture"
+  - "abstract algebra group theory"
+  - "number theory cryptography"
+  - "topology geometry"
+  - "probability statistics lecture"
+  - "calculus differential equations"
+  - "discrete mathematics"
+
+  # Machine Learning / AI
+  - "machine learning theory lecture"
+  - "deep learning neural networks explained"
+  - "reinforcement learning lecture"
+
+  # Documentary style
+  - "computer science documentary"
+  - "mathematics documentary 2024 2025 2026"
+  - "history of computing documentary"
+  - "technology explained deep dive"
+
+  # Chinese language
+  - "计算机科学 课程"
+  - "数学 公开课"
+  - "算法 可视化 讲解"
+  - "操作系统 课程"
+  - "线性代数 可视化"
+  - "机器学习 数学 基础"
+
+exclude_keywords:
+  - "try not to"
+  - "challenge"
+  - "meme"
+  - "funny"
+  - "cringe"
+  - "reaction"
+  - "asmr"
+  - "speedrun"
+  - "gameplay"
+  - "stream"
+  - "fortnite"
+  - "minecraft"
+  - "gta"
+  - "cooking"
+  - "gaming"
